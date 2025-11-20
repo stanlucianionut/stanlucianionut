@@ -1,4 +1,4 @@
-## 👾 Hi, I'm Lucian
+## 👾  Lucian Stan
 
 Cybersecurity enthusiast focused on learning offensive security through hands-on labs, real-world attack simulations, and continuous skill-building. I enjoy breaking things in controlled environments, understanding how they work, and fixing them the right way.  
 
