@@ -11,7 +11,8 @@ Background in software testing with strengths in analysis, troubleshooting, and 
 - Expanding knowledge of networking, protocols, and security fundamentals
 
 ### 🛠 Tools & Skills
-- **Offensive Security:** Recon, enumeration, vuln scanning, CTF-style problem solving  
+- **Offensive Security:** Recon, enumeration, vuln scanning, CTF-style analysis  
 - **Languages:** Python, SQL  
 - **Platforms:** Linux, Windows, Azure  
+- **Visualization & Reporting:** Power BI, Tableau, Excel, dashboarding, data visualization  
 - **Knowledge Areas:** Networking basics, QA methodology, troubleshooting, security concepts
