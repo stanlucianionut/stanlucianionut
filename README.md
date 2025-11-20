@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👾 Hi, I'm Lucian
 
-<!--
-**stanlucianionut/stanlucianionut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity enthusiast focused on learning offensive security through hands-on labs, real-world attack simulations, and continuous skill-building. I enjoy breaking things in controlled environments, understanding how they work, and fixing them the right way.  
 
-Here are some ideas to get you started:
+Background in software testing with strengths in analysis, troubleshooting, and methodical investigation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔐 What I'm Working On
+- Pentesting labs (TryHackMe, Hack The Box)
+- CompTIA Security+ preparation
+- Scripting for automation and reconnaissance (Python + Bash)
+- Expanding knowledge of networking, protocols, and security fundamentals
+
+### 🛠 Tools & Skills
+- **Offensive Security:** Recon, enumeration, vuln scanning, CTF-style problem solving  
+- **Languages:** Python, SQL  
+- **Platforms:** Linux, Windows, Azure  
+- **Knowledge Areas:** Networking basics, QA methodology, troubleshooting, security concepts
